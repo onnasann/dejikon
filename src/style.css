@@ -44,6 +44,12 @@ aside .empty button{color:#fff}
 /* Match the reference spacing around the control panel at every screen width. */
 aside{padding:13px}
 
+.store-list {
+  max-height: 50dvh;
+  overflow-y: auto;
+  padding: 3px;
+}
+
 /* Two folded sign stripes beneath the title. */
 aside .intro{position:relative;overflow:hidden;padding-bottom:34px}
 aside .intro::before,aside .intro::after{content:"";position:absolute;left:16px;right:16px;height:26px;pointer-events:none}
