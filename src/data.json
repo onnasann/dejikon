@@ -2,6 +2,7 @@
   "stores": [
     {
       "id": "sakura",
+      "photo": "パーラークラウン桜上水店舗.jpg",
       "name": "パーラー桜上水店",
       "area": "桜上水",
       "address": "東京都世田谷区桜上水5-30-8",
@@ -11,6 +12,7 @@
       ],
       "exchange": {
         "name": "桜上水交換所",
+        "photo": "パーラクラウン桜上水TUC.jpg",
         "position": [
           35.6681908,
           139.6330953
@@ -20,6 +22,7 @@
     },
     {
       "id": "karasutomo",
+      "photo": "パーラートモエ店舗.jpg",
       "name": "パーラートモエ",
       "area": "千歳烏山",
       "address": "東京都世田谷区南烏山5-11-5",
@@ -29,6 +32,7 @@
       ],
       "exchange": {
         "name": "千歳烏山駅前店",
+        "photo": "パーラートモエTUC.jpg",
         "position": [
           35.667764,
           139.6023009
@@ -38,6 +42,7 @@
     },
     {
       "id": "gardenkarasuyama",
+      "photo": "新!ガーデン千歳烏山店舗.jpg",
       "name": "新！ガーデン千歳烏山",
       "area": "千歳烏山",
       "address": "東京都世田谷区南烏山5-19-9",
@@ -47,6 +52,7 @@
       ],
       "exchange": {
         "name": "店舗",
+        "photo": "新!ガーデン千歳烏山TUC.jpg",
         "position": [
           35.6666456,
           139.6021144
@@ -127,6 +133,7 @@
       "address": "東京都世田谷区若林4-25-14"
     }
   ],
+  "setagayaPrizePhoto": "世田谷区取扱景品.jpg",
   "atms": [
     {
       "name": "サンプル ATM 1（架空）",
