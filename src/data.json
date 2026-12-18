@@ -2,8 +2,10 @@
   "stores": [
     {
       "id": "sakura",
+      "pWorldUrl": "https://www.p-world.co.jp/tokyo/crown-s.htm",
       "photo": "パーラークラウン桜上水店舗.jpg",
       "name": "パーラー桜上水店",
+      "reading": "ぱーらーさくらじょうすいてん",
       "area": "桜上水",
       "address": "東京都世田谷区桜上水5-30-8",
       "position": [
@@ -11,19 +13,20 @@
         139.6325844
       ],
       "exchange": {
-        "name": "桜上水交換所",
-        "photo": "パーラクラウン桜上水TUC.jpg",
+        "name": "パーラークラウン桜上水",
+        "photo": "パーラークラウン桜上水TUC.jpg",
         "position": [
           35.6681908,
           139.6330953
-        ],
-        "note": "入口・営業時間・対応関係は実地調査後に登録します。"
+        ]
       }
     },
     {
       "id": "karasutomo",
+      "pWorldUrl": "https://www.p-world.co.jp/tokyo/tomoe.htm",
       "photo": "パーラートモエ店舗.jpg",
       "name": "パーラートモエ",
+      "reading": "ぱーらーともえ",
       "area": "千歳烏山",
       "address": "東京都世田谷区南烏山5-11-5",
       "position": [
@@ -31,19 +34,20 @@
         139.6024175
       ],
       "exchange": {
-        "name": "千歳烏山駅前店",
+        "name": "パーラートモエ",
         "photo": "パーラートモエTUC.jpg",
         "position": [
           35.667764,
           139.6023009
-        ],
-        "note": "入口・営業時間・対応関係は実地調査後に登録します。"
+        ]
       }
     },
     {
       "id": "gardenkarasuyama",
+      "pWorldUrl": "https://www.p-world.co.jp/tokyo/garden-chitose.htm",
       "photo": "新!ガーデン千歳烏山店舗.jpg",
       "name": "新！ガーデン千歳烏山",
+      "reading": "しんがーでんちとせからすやま",
       "area": "千歳烏山",
       "address": "東京都世田谷区南烏山5-19-9",
       "position": [
@@ -51,117 +55,185 @@
         139.6019954
       ],
       "exchange": {
-        "name": "店舗",
+        "name": "新!ガーデン千歳烏山",
         "photo": "新!ガーデン千歳烏山TUC.jpg",
         "position": [
           35.6666456,
           139.6021144
-        ],
-        "note": "入口・営業時間・対応関係は実地調査後に登録します。"
+        ]
       }
     },
     {
       "id": "pworld-37273",
+      "pWorldUrl": "https://www.p-world.co.jp/tokyo/sancha1.htm",
+      "photo": "ガイアネクスト三軒茶屋I 店舗.jpg",
       "name": "ガイアネクスト三軒茶屋Ⅰ",
+      "reading": "がいあねくすとさんげんぢゃや1",
       "area": "三軒茶屋",
-      "address": "東京都世田谷区三軒茶屋1丁目39番7号 ショッピングプラザベルア-ジュ地下1階"
+      "address": "東京都世田谷区三軒茶屋1丁目39番7号 ショッピングプラザベルア-ジュ地下1階",
+      "position": [
+        35.6435098,
+        139.671677
+      ],
+      "exchange": {
+        "name": "ガイアネクスト三軒茶屋Ⅰ",
+        "photo": "ガイアネクスト三軒茶屋I TUCjpg.jpg",
+        "position": [
+          35.6435098,
+          139.671677
+        ],
+        "note": "ガイアネクスト三軒茶屋Ⅰの交換所は同じ建物内にあります。"
+      }
     },
     {
       "id": "pworld-45001",
+      "pWorldUrl": "https://www.p-world.co.jp/tokyo/gold-se.htm",
+      "photo": "ゴールド二子玉川店舗.jpg",
       "name": "ゴールド 二子玉川店",
+      "reading": "ごーるどふたこたまがわてん",
       "area": "二子玉川",
-      "address": "東京都世田谷区玉川3-6-1"
+      "address": "東京都世田谷区玉川3-6-1",
+      "position": [
+        35.6122623,
+        139.6264576
+      ],
+      "exchange": {
+        "photo": "ゴールド二子玉川TUC.jpg",
+        "position": [
+          35.6122658,
+          139.6263555
+        ]
+      }
     },
     {
       "id": "pworld-15895",
+      "pWorldUrl": "https://www.p-world.co.jp/tokyo/king-setagaya.htm",
       "name": "キングNo．1世田谷店",
+      "reading": "きんぐなんばーわんせたがやてん",
       "area": "千歳船橋",
       "address": "東京都世田谷区船橋1-1-18"
     },
     {
       "id": "pworld-30872",
+      "pWorldUrl": "https://www.p-world.co.jp/tokyo/kaleido-shimokita.htm",
       "name": "カレイド下北沢店",
+      "reading": "かれいどしもきたざわてん",
       "area": "下北沢",
       "address": "東京都世田谷区北沢2-10-12"
     },
     {
       "id": "pworld-39908",
+      "pWorldUrl": "https://www.p-world.co.jp/tokyo/kaleido-kyodo.htm",
       "name": "カレイド経堂店",
+      "reading": "かれいどきょうどうてん",
       "area": "経堂",
       "address": "東京都世田谷区宮坂3-9-1"
     },
     {
       "id": "pworld-13644",
+      "pWorldUrl": "https://www.p-world.co.jp/tokyo/sancha2.htm",
+      "photo": "ガイアネクスト三軒茶屋Ⅱ店舗.jpg",
       "name": "ガイアネクスト三軒茶屋Ⅱ",
+      "reading": "がいあねくすとさんげんぢゃや2",
       "area": "三軒茶屋",
-      "address": "東京都世田谷区太子堂二丁目17番8号 三徳ビル1，2，3階"
+      "address": "東京都世田谷区太子堂二丁目17番8号 三徳ビル1，2，3階",
+      "position": [
+        35.6449766,
+        139.6707218
+      ],
+      "exchange": {
+        "photo": "ガイアネクスト三軒茶屋ⅡTUC.jpg",
+        "position": [
+          35.6453947,
+          139.6705936
+        ]
+      }
     },
     {
       "id": "pworld-11887",
+      "pWorldUrl": "https://www.p-world.co.jp/tokyo/hinomaru-komazawa.htm",
+      "photo": "ヒノマル駒沢店舗.jpg",
       "name": "ヒノマル駒沢店",
+      "reading": "ひのまるこまざわてん",
       "area": "駒沢",
-      "address": "東京都世田谷区駒沢2-17-2"
+      "address": "東京都世田谷区駒沢2-17-2",
+      "position": [
+        35.6314162,
+        139.6571307
+      ],
+      "exchange": {
+        "photo": "ヒノマル駒沢TUC.jpg",
+        "position": [
+          35.6312555,
+          139.6566319
+        ]
+      }
     },
     {
       "id": "pworld-24649",
+      "pWorldUrl": "https://www.p-world.co.jp/tokyo/gold-on-soshigaya.htm",
       "name": "ゴードン祖師谷店",
+      "reading": "ごーどんそしがやてん",
       "area": "祖師ヶ谷大蔵",
       "address": "東京都世田谷区祖師谷3-1-20"
     },
     {
       "id": "pworld-94511",
+      "pWorldUrl": "https://www.p-world.co.jp/tokyo/megagaia-meidaimae.htm",
+      "photo": "メガガイア明大前店舗.jpg",
       "name": "メガガイア明大前店",
+      "reading": "めががいあめいだいまえてん",
       "area": "明大前",
-      "address": "東京都世田谷区松原2-45-12 ガイア明大前ビルⅠ"
+      "address": "東京都世田谷区松原2-45-12 ガイア明大前ビルⅠ",
+      "position": [
+        35.6685928,
+        139.6498092
+      ],
+      "exchange": {
+        "photo": "メガガイア明大前TUC.jpg",
+        "position": [
+          35.6684289,
+          139.6495919
+        ]
+      }
     },
     {
       "id": "pworld-82120",
+      "pWorldUrl": "https://www.p-world.co.jp/tokyo/gaia-kyodo.htm",
       "name": "ガイア経堂店",
+      "reading": "がいあきょうどうてん",
       "area": "経堂",
       "address": "東京都世田谷区経堂2-4-1"
     },
     {
       "id": "pworld-68925",
+      "pWorldUrl": "https://www.p-world.co.jp/tokyo/hinomaru-yoga.htm",
+      "photo": "ヒノマル用賀店舗.jpg",
       "name": "ヒノマル用賀店",
+      "reading": "ひのまるようがてん",
       "area": "用賀",
-      "address": "東京都世田谷区用賀4-3-1"
+      "address": "東京都世田谷区用賀4-3-1",
+      "position": [
+        35.6273592,
+        139.6347735
+      ],
+      "exchange": {
+        "name": "ヒノマル用賀店",
+        "photo": "ヒノマル用賀TUC.jpg",
+        "position": [
+          35.6273966,
+          139.6352005
+        ]
+      }
     },
     {
       "id": "pworld-69655",
+      "pWorldUrl": "https://www.p-world.co.jp/tokyo/aqua-h2o.htm",
       "name": "ＡＱＵＡ　Ｈ２Ｏ",
+      "reading": "あくあえいちつーおー",
       "area": "若林",
       "address": "東京都世田谷区若林4-25-14"
     }
   ],
-  "setagayaPrizePhoto": "世田谷区取扱景品.jpg",
-  "atms": [
-    {
-      "name": "サンプル ATM 1（架空）",
-      "position": [
-        35.6925,
-        139.7038
-      ]
-    },
-    {
-      "name": "サンプル ATM 2（架空）",
-      "position": [
-        35.6944,
-        139.6989
-      ]
-    },
-    {
-      "name": "サンプル ATM 3（架空）",
-      "position": [
-        35.7297,
-        139.714
-      ]
-    },
-    {
-      "name": "サンプル ATM 4（架空）",
-      "position": [
-        35.7109,
-        139.7746
-      ]
-    }
-  ]
+  "setagayaPrizePhoto": "世田谷区取扱景品.jpg"
 }
